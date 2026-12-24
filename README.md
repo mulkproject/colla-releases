@@ -138,6 +138,16 @@ Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
 
+### v1.3.0 — organise your projects
+- **Rename** any saved project from its card (pencil button) — home strip and
+  projects page alike, with a 40-character limit and save/cancel dialog
+- **Search your projects** on the projects page — matches project names and
+  template styles, with a friendly no-results state
+- **Grouped by month and year**: section headers ("December 2026 · 2 projects")
+  keep long libraries tidy, newest first
+- **Multi-select delete**: long-press a card to start a selection sweep, tap
+  more cards (or Select all), then delete them in one confirmed action
+
 ### v1.2.1 — clearer home header
 - **Labels under the header icons**: "Projects" and "Updates" are now
   self-explanatory at a glance
