@@ -1,6 +1,6 @@
 {
-  "version": "1.4.0",
-  "notes": "New GIF templates: glitter, shimmer, bokeh, confetti, hearts and snow that loop forever - and those designs now export as animated GIFs.",
-  "apk": "releases/v1.4.0/app-release.apk",
+  "version": "1.4.1",
+  "notes": "Fix: the caption editor now sits above the keyboard, so every caption and sticker label is visible while you type.",
+  "apk": "releases/v1.4.1/app-release.apk",
   "size": 53867114
 }

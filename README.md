@@ -145,6 +145,14 @@ Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
 
+### v1.4.1 - caption editor keyboard fix
+
+- **The Captions & labels sheet now lifts above the on-screen keyboard**, so on
+  designs with five or more captions every row - not just the first few - stays
+  visible while you type; tapping a row also scrolls it into the visible area
+- "Next" on the keyboard now moves between caption rows instead of applying
+  the sheet; the last row finishes and applies
+- Tap outside a field to dismiss the keyboard without closing the sheet
 ### v1.4.0 - animated GIF templates & GIF export
 - **Six new GIF templates**: Glitter Party, Golden Hour Bokeh, Confetti Drop,
   Floating Hearts, First Snow and Shimmer Story - each with a seamless looping
