@@ -138,6 +138,16 @@ Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
 
+### v1.3.1 — clearer updates & smarter layout swapping
+- **Visible checking state**: the Updates icon spins with an accent ring while
+  it checks GitHub, so the tap always feels acknowledged
+- **Templates button**: the header now has a clearly labelled "Templates"
+  button (replacing the cramped counter pill) — the full design count lives in
+  the template library header
+- **Like-for-like layout swaps**: the editor's Swap strip now leads with
+  templates that hold the **same number of photos**, and every thumbnail shows
+  its photo count — no more accidentally landing on a different grid size
+
 ### v1.3.0 — organise your projects
 - **Rename** any saved project from its card (pencil button) — home strip and
   projects page alike, with a 40-character limit and save/cancel dialog
