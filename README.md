@@ -15,16 +15,23 @@ to share anywhere.
 ### Template-first creation
 - **Step 1 is always choosing a template.** The "Start a collage" flow opens a
   searchable template library with filters for *Ready-made*, *Seasonal*, *Grids*,
-  *Film*, *Editorial*, *Playful*, *Minimal* and *Shapes*.
-- **67 unique designs**, each with its own palette, backdrop, decorative doodles,
-  typography and slot geometry — including a 16-photo 4×4 grid as the maximum.
+  *Film*, *Editorial*, *Playful*, *Minimal*, *Shapes* and *GIF*.
+- **73 unique designs**, each with its own palette, backdrop, decorative doodles,
+  typography and slot geometry - including a 16-photo 4x4 grid as the maximum.
 
-### Ready-made designs (14 of them)
+### Ready-made designs (20 of them)
 Pre-composed boards — photos, borders, colours and text already set — for
 Christmas, autumn, Halloween, winter, spring, summer, Valentine's, birthdays,
 New Year and more. Just swap the sample photos and words for your own. Ready-made
 designs **never export their sample photos**: the app blocks export until every
 sample frame has been replaced with one of yours.
+
+### Animated GIF templates (6 of them)
+Six designs built around seamless looping motion - glitter & sparkles, a soft
+shimmer sweep, glowing bokeh orbs, tumbling confetti, rising hearts and drifting
+snow. They animate live in the editor and **export as real animated GIF89a
+loops** (480 px, 24 frames, ~2.5 MB, loops forever) instead of PNG, saved to the
+gallery or shared straight to your apps. Everything else still exports PNG.
 
 ### Borders for every season
 Pick a decorative frame for any template in the Style panel: Christmas (holly,
@@ -137,6 +144,19 @@ Alternatively, publish a GitHub Release (tag + APK asset); the app checks the
 Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
+
+### v1.4.0 - animated GIF templates & GIF export
+- **Six new GIF templates**: Glitter Party, Golden Hour Bokeh, Confetti Drop,
+  Floating Hearts, First Snow and Shimmer Story - each with a seamless looping
+  animated effect (glitter, bokeh, confetti, hearts, snow and a shimmer sweep)
+  plus its own palette, layout and typography
+- **GIF export**: GIF templates animate live in the editor and the export sheet,
+  then save/share as a **looping animated GIF** (480 px, 24 frames at 100 ms,
+  ~2.5 MB) - to the gallery, the share sheet or straight to WhatsApp,
+  Instagram, Facebook or X; PNG export is untouched for every other design
+- New **GIF** filter in the template library and a GIF badge on the cards
+- Pure-Dart GIF encoder (global palette + dithering + LZW) - no new permissions,
+  no new dependencies; still fully offline except the update check
 
 ### v1.3.2 — swap only what matches
 - **The Swap layout strip now shows only templates with the same photo count**

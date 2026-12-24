@@ -1,6 +1,6 @@
 {
-  "version": "1.3.2",
-  "notes": "Swap layout now only offers templates with the same photo count — an 'Other sizes' toggle reveals the rest when you want a different grid.",
-  "apk": "releases/v1.3.2/app-release.apk",
-  "size": 53555646
+  "version": "1.4.0",
+  "notes": "New GIF templates: glitter, shimmer, bokeh, confetti, hearts and snow that loop forever - and those designs now export as animated GIFs.",
+  "apk": "releases/v1.4.0/app-release.apk",
+  "size": 53867114
 }
