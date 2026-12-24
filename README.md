@@ -1,0 +1,134 @@
+# Colla — a template-first collage studio for Android
+
+**Colla** turns your camera roll into designed keepsakes. Pick from **67 handcrafted
+templates** — clean grids from 2×2 up to a full 4×4 (16 photos), ready-made seasonal
+designs, film strips, editorial storyboards and a fully art-directed celebration
+series — drop in your photos, adjust every frame, and export a high-resolution PNG
+to share anywhere.
+
+> Works **fully offline**. Your photos, edits and exports never leave your device.
+
+---
+
+## ✨ Features
+
+### Template-first creation
+- **Step 1 is always choosing a template.** The "Start a collage" flow opens a
+  searchable template library with filters for *Ready-made*, *Seasonal*, *Grids*,
+  *Film*, *Editorial*, *Playful*, *Minimal* and *Shapes*.
+- **67 unique designs**, each with its own palette, backdrop, decorative doodles,
+  typography and slot geometry — including a 16-photo 4×4 grid as the maximum.
+
+### Ready-made designs (14 of them)
+Pre-composed boards — photos, borders, colours and text already set — for
+Christmas, autumn, Halloween, winter, spring, summer, Valentine's, birthdays,
+New Year and more. Just swap the sample photos and words for your own. Ready-made
+designs **never export their sample photos**: the app blocks export until every
+sample frame has been replaced with one of yours.
+
+### Borders for every season
+Pick a decorative frame for any template in the Style panel: Christmas (holly,
+berries and a red-gold ribbon), Winter, Spring blossoms, Summer, Autumn leaves,
+Halloween pumpkins and bats, Valentine hearts, Birthday confetti, New Year
+sparkles, or a warm gallery mat. Borders are painted into the export.
+
+### Make every photo fit
+- **Pinch to zoom** and **drag to pan** any photo right on the canvas
+- **Double-tap** a photo to open the full framing sheet (pan, zoom, fill/fit, reset)
+- Tap a photo to replace, adjust or remove it; fill every empty frame in one go
+
+### Text with personality
+Title + subtitle with five font families (serif, italic, poster, script, sans),
+size slider, colour swatches, nine placement positions and uppercase styling —
+rendered into the final image.
+
+### Export & share
+- High-resolution PNG export (up to 1600 px longest side) saved straight to your
+  gallery's Colla album (or downloaded on the web)
+- **Quick share** row in the export sheet: one-tap hand-off to WhatsApp,
+  Instagram, Facebook or X, plus the classic Android share sheet under "More"
+- Seven colour-mood filters, seven background swatches, spacing and corner
+  sliders, decorative confetti/stars/blobs/swatch-board layers
+
+### Storyboard series (9 art-directed templates)
+Fully designed boards with washi tape, gold photo corners, sticker chips,
+ribbon banners, fireworks, colour swatches and torn-paper textures:
+
+| Template | Mood |
+| --- | --- |
+| Celebrate Today | gold ribbons & champagne doodles |
+| Happy Birthday | balloons, cake & gift tags |
+| Christmas Moments | washi tape & pine sprigs |
+| Plum Midnight / Cheers to 2027 | New Year fireworks |
+| Weekend Stories | moodboard with swatch grid |
+| Collected Moments | 6-photo storyboard with film strip |
+| Holiday Moments | five gold-trimmed frames |
+| Before & After | twin transformation cards |
+
+---
+
+## 📲 Install
+
+1. Download the latest APK from [`releases/`](releases/) in this repo, or from a
+   GitHub Release if one is published.
+2. Open the APK on your Android phone (Android 8+ may ask to allow installs from
+   your browser once — a standard Android security step).
+3. Install and enjoy. No account, no internet required.
+
+Minimum Android version: **API 21 (Android 5.0)+**.
+
+## 🔄 In-app updates
+
+Colla checks GitHub for a newer version and shows an **Update available** banner
+on the home screen. Tap **Update** and the app downloads the new APK with a
+progress bar, then opens Android's package installer.
+
+- The first update asks for a one-time *"Install unknown apps from this source"*
+  permission — that's Android protecting you, allow it for Colla.
+- Checking for updates is the **only** network call the app makes by itself, and
+  it never uploads anything.
+
+## 🔒 Privacy & data safety
+
+- Photos are loaded into memory for editing and **never uploaded** anywhere.
+- Exports are saved to your gallery on-device, or shared **directly from your
+  phone** to the app you pick — Colla adds nothing in between.
+- No analytics, no tracking, no accounts.
+- `INTERNET` permission is used exclusively for the update check.
+
+## 🛠 Release process (maintainers)
+
+The release repo layout:
+
+```
+latest.json                        ← update manifest the app reads
+releases/v1.0.0/app-release.apk    ← versioned APK artifacts
+```
+
+To ship a new version:
+
+1. Bump `version:` in `pubspec.yaml` of the app repo (e.g. `1.1.0+2`).
+2. `flutter build apk --release`
+3. Copy the APK to `releases/v<new>/app-release.apk` in this repo.
+4. Update `latest.json` with the new `version`, `notes`, `apk` path and `size`.
+5. Commit and push — installed apps pick the update up on their next launch.
+
+Alternatively, publish a GitHub Release (tag + APK asset); the app checks the
+Releases API first and falls back to `latest.json`.
+
+## 📝 Changelog
+
+### v1.0.0 — first release
+- 67 templates across six categories + the 9-template storyboard series
+- 14 ready-made pre-filled designs with seasonal borders
+- 11 border/frame themes selectable in the editor
+- Pinch-to-zoom / drag-to-pan photo framing, double-tap adjust sheet
+- Title & subtitle typography with 5 fonts, sizes, colours, placements
+- 7 colour-mood filters, decor layers, spacing/corner controls
+- PNG export (up to 1600 px) to gallery, quick-share to WhatsApp/Instagram/
+  Facebook/X + system share sheet
+- In-app updates via GitHub Releases
+
+---
+
+Made with 🧡 for the moments in between.
