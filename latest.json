@@ -1,6 +1,6 @@
 {
-  "version": "1.2.0",
-  "notes": "New 'Your projects' page — a full library of saved collages with quick access from the home header, See-all links and delete with confirmation.",
-  "apk": "releases/v1.2.0/app-release.apk",
-  "size": 53391662
+  "version": "1.2.1",
+  "notes": "Clearer home header: labelled Projects and Updates buttons, and the designs counter now opens the full template library.",
+  "apk": "releases/v1.2.1/app-release.apk",
+  "size": 53391706
 }

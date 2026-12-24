@@ -138,6 +138,12 @@ Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
 
+### v1.2.1 — clearer home header
+- **Labels under the header icons**: "Projects" and "Updates" are now
+  self-explanatory at a glance
+- **The designs counter is a button**: tapping "67 designs ›" jumps straight
+  into the full template library (step 1 of creating a collage)
+
 ### v1.2.0 — the projects page
 - **New "Your projects" page**: a full-screen library of saved collages with
   responsive grid, empty-state onboarding and delete-with-confirmation
