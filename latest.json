@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
-  "notes": "Editable captions & sticker labels with character limits, saved projects you can reopen and keep editing, and a quick update button in the home header.",
-  "apk": "releases/v1.1.0/app-release.apk",
-  "size": 53375210
+  "version": "1.2.0",
+  "notes": "New 'Your projects' page — a full library of saved collages with quick access from the home header, See-all links and delete with confirmation.",
+  "apk": "releases/v1.2.0/app-release.apk",
+  "size": 53391662
 }

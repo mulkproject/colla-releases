@@ -56,6 +56,12 @@ photos, framing, border, captions, sticker labels, text and filter — to the
 phone. A **"Your projects"** strip on the home screen lets you reopen any
 project and keep editing, or delete it. Everything stays on-device.
 
+### 🗂 Your projects page
+A dedicated page for every saved collage, reachable from the **bookmark icon
+in the home header**, the "See all" link on the home strip, or the empty-state
+CTA — browse, reopen, keep editing, or delete. The home header keeps quick
+buttons for both **Your projects** and **Check for updates**.
+
 ### Export & share
 - High-resolution PNG export (up to 1600 px longest side) saved straight to your
   gallery's Colla album (or downloaded on the web)
@@ -131,6 +137,13 @@ Alternatively, publish a GitHub Release (tag + APK asset); the app checks the
 Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
+
+### v1.2.0 — the projects page
+- **New "Your projects" page**: a full-screen library of saved collages with
+  responsive grid, empty-state onboarding and delete-with-confirmation
+- Quick access from the **bookmark icon in the home header**, the strip's
+  **See all** link, or when starting fresh from an empty projects page
+- Lists now refresh automatically after you save or edit a project and return
 
 ### v1.1.0 — captions, stickers & saved projects
 - **Editable captions & sticker labels**: polaroid notes, photo-corner chip
