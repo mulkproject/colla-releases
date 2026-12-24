@@ -138,6 +138,14 @@ Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
 
+### v1.3.2 — swap only what matches
+- **The Swap layout strip now shows only templates with the same photo count**
+  as the current one — no more 4×4 or 3×3 options sneaking in when you're on a
+  2×2, and every tap produces a true like-for-like swap
+- A small **"Other sizes"** toggle reveals all templates (nearest counts
+  first) when changing the grid size is intentional; "Same size" switches back
+- Header subtitle reflects the mode: "Same size only · 4 photos" / "All sizes"
+
 ### v1.3.1 — clearer updates & smarter layout swapping
 - **Visible checking state**: the Updates icon spins with an accent ring while
   it checks GitHub, so the tap always feels acknowledged
