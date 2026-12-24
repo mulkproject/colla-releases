@@ -1,6 +1,6 @@
 {
-  "version": "1.0.0",
-  "notes": "First release: 67 templates, 14 ready-made designs, seasonal borders, pinch-to-zoom framing, PNG export and quick share.",
-  "apk": "releases/v1.0.0/app-release.apk",
-  "size": 53161750
+  "version": "1.1.0",
+  "notes": "Editable captions & sticker labels with character limits, saved projects you can reopen and keep editing, and a quick update button in the home header.",
+  "apk": "releases/v1.1.0/app-release.apk",
+  "size": 53375210
 }

@@ -42,6 +42,20 @@ Title + subtitle with five font families (serif, italic, poster, script, sans),
 size slider, colour swatches, nine placement positions and uppercase styling —
 rendered into the final image.
 
+### Editable captions & sticker labels
+The small texts that sit on a design — handwritten polaroid notes, the chip
+labels under photo-corner cards and the sticker chips ("GOOD TIMES", "COZY
+DAYS", "THE PROCESS"…) — are all editable in one place (Layout tab →
+**Captions**). Per-style character budgets (e.g. 22 for polaroid notes, 14 for
+chips) keep every layout balanced; each field shows a live counter and a
+one-tap reset back to the design's original words.
+
+### Saved projects
+Tap the **bookmark** button in the editor to save the whole collage — layout,
+photos, framing, border, captions, sticker labels, text and filter — to the
+phone. A **"Your projects"** strip on the home screen lets you reopen any
+project and keep editing, or delete it. Everything stays on-device.
+
 ### Export & share
 - High-resolution PNG export (up to 1600 px longest side) saved straight to your
   gallery's Colla album (or downloaded on the web)
@@ -117,6 +131,19 @@ Alternatively, publish a GitHub Release (tag + APK asset); the app checks the
 Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
+
+### v1.1.0 — captions, stickers & saved projects
+- **Editable captions & sticker labels**: polaroid notes, photo-corner chip
+  labels and sticker chips can now be rewritten with per-style character
+  limits, live counters and one-tap reset to the design's original words
+  (Layout tab → Captions, or the ✏️ tool when a captioned photo is selected)
+- **Saved projects**: bookmark button in the editor saves the full collage
+  (photos, framing, border, captions, stickers, text, filter) on-device; the
+  new "Your projects" strip on Home reopens or deletes them
+- **Quick update access**: "Check for updates" icon button in the home header,
+  next to the design counter
+- Under-the-hood: per-photo caption/sticker overrides flow through canvas,
+  export and project files
 
 ### v1.0.0 — first release
 - 67 templates across six categories + the 9-template storyboard series
