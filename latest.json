@@ -1,6 +1,6 @@
 {
-  "version": "1.4.1",
-  "notes": "Fix: the caption editor now sits above the keyboard, so every caption and sticker label is visible while you type.",
-  "apk": "releases/v1.4.1/app-release.apk",
-  "size": 53867114
+  "version": "1.5.0",
+  "notes": "Four new GIF effects (fireworks, petals, bubbles, aurora) with six more animated designs - and the swap strip now only offers animated layouts for GIF designs.",
+  "apk": "releases/v1.5.0/app-release.apk",
+  "size": 53981802
 }

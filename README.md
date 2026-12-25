@@ -16,21 +16,22 @@ to share anywhere.
 - **Step 1 is always choosing a template.** The "Start a collage" flow opens a
   searchable template library with filters for *Ready-made*, *Seasonal*, *Grids*,
   *Film*, *Editorial*, *Playful*, *Minimal*, *Shapes* and *GIF*.
-- **73 unique designs**, each with its own palette, backdrop, decorative doodles,
+- **79 unique designs**, each with its own palette, backdrop, decorative doodles,
   typography and slot geometry - including a 16-photo 4x4 grid as the maximum.
 
-### Ready-made designs (20 of them)
+### Ready-made designs (26 of them)
 Pre-composed boards — photos, borders, colours and text already set — for
 Christmas, autumn, Halloween, winter, spring, summer, Valentine's, birthdays,
 New Year and more. Just swap the sample photos and words for your own. Ready-made
 designs **never export their sample photos**: the app blocks export until every
 sample frame has been replaced with one of yours.
 
-### Animated GIF templates (6 of them)
-Six designs built around seamless looping motion - glitter & sparkles, a soft
+### Animated GIF templates (10 of them)
+Ten designs built around seamless looping motion - glitter & sparkles, a soft
 shimmer sweep, glowing bokeh orbs, tumbling confetti, rising hearts and drifting
-snow. They animate live in the editor and **export as real animated GIF89a
-loops** (480 px, 24 frames, ~2.5 MB, loops forever) instead of PNG, saved to the
+snow, fireworks, sakura petals, glossy bubbles and aurora ribbons. They animate
+live in the editor and **export as real animated GIF89a loops** (480 px,
+24 frames, ~2.5 MB, loops forever) instead of PNG, saved to the
 gallery or shared straight to your apps. Everything else still exports PNG.
 
 ### Borders for every season
@@ -145,6 +146,15 @@ Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
 
+### v1.5.0 - more GIF effects & fireworks
+
+- **Four new animated effects**: fireworks (rockets bursting into radiating
+  sparks), sakura petals, glossy bubbles and waving northern-lights aurora
+- **Six new GIF templates**: Midnight Fireworks, Festival Night, Petal Drift,
+  Sakura Days, Bubble Toast and Aurora Nights - ten animated designs in total
+- **Smarter swap strip**: on a GIF design the swap strip now offers animated
+  GIF layouts only, so every swap keeps the effect; plain designs still find
+  the GIF layouts sorted to the end of Other sizes
 ### v1.4.1 - caption editor keyboard fix
 
 - **The Captions & labels sheet now lifts above the on-screen keyboard**, so on
