@@ -15,11 +15,11 @@ to share anywhere.
 ### Template-first creation
 - **Step 1 is always choosing a template.** The "Start a collage" flow opens a
   searchable template library with filters for *Ready-made*, *Seasonal*, *Grids*,
-  *Film*, *Editorial*, *Playful*, *Minimal*, *Shapes*, *GIF* and *Business*.
-- **89 unique designs**, each with its own palette, backdrop, decorative doodles,
+  *Film*, *Editorial*, *Playful*, *Minimal*, *Shapes*, *GIF*, *Business* and *Invitations*.
+- **103 unique designs**, each with its own palette, backdrop, decorative doodles,
   typography and slot geometry - including a 16-photo 4x4 grid as the maximum.
 
-### Ready-made designs (36 of them)
+### Ready-made designs (50 of them)
 Pre-composed boards — photos, borders, colours and text already set — for
 Christmas, autumn, Halloween, winter, spring, summer, Valentine's, birthdays,
 New Year and more. Just swap the sample photos and words for your own. Ready-made
@@ -146,6 +146,17 @@ Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
 
+### v1.7.0 - invitations, greeting cards & more menus
+
+- **New Invitations & cards category with ten ready-made designs**: Save the
+  Date (wedding), Pool Party Invite, Anniversary Dinner, Baby Shower, Grad
+  Party, Housewarming, plus Birthday Wishes, Thank You, Congratulations and
+  a Seasonal Greetings card with its festive border
+- **More business designs**: Bistro Menu (restaurant menu flyer), Price List
+  (eight-line service list), Shop Lookbook (eight-product catalog page) and
+  BBQ Weekend (food-truck style flyer with deal chips)
+- Every invite and card is pre-filled: swap the photo, edit the names, dates
+  and RSVP chips, and share it today
 ### v1.6.0 - business flyers, menus & posters
 
 - **New Business category with ten ready-made designs** for small business
