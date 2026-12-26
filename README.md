@@ -15,11 +15,11 @@ to share anywhere.
 ### Template-first creation
 - **Step 1 is always choosing a template.** The "Start a collage" flow opens a
   searchable template library with filters for *Ready-made*, *Seasonal*, *Grids*,
-  *Film*, *Editorial*, *Playful*, *Minimal*, *Shapes* and *GIF*.
-- **79 unique designs**, each with its own palette, backdrop, decorative doodles,
+  *Film*, *Editorial*, *Playful*, *Minimal*, *Shapes*, *GIF* and *Business*.
+- **89 unique designs**, each with its own palette, backdrop, decorative doodles,
   typography and slot geometry - including a 16-photo 4x4 grid as the maximum.
 
-### Ready-made designs (26 of them)
+### Ready-made designs (36 of them)
 Pre-composed boards — photos, borders, colours and text already set — for
 Christmas, autumn, Halloween, winter, spring, summer, Valentine's, birthdays,
 New Year and more. Just swap the sample photos and words for your own. Ready-made
@@ -146,6 +146,17 @@ Releases API first and falls back to `latest.json`.
 
 ## 📝 Changelog
 
+### v1.6.0 - business flyers, menus & posters
+
+- **New Business category with ten ready-made designs** for small business
+  owners: Grand Opening flyer, Mega Sale story poster, Coffee House Menu,
+  Glow Salon service menu, New Collection catalog page, Just Dropped product
+  post, Lunch Special wide promo, Bakery Weekend story, Open House flyer and
+  a Spring Glow offer post
+- **Editable price & item chips**: stickers now support longer labels (up to
+  26 characters) so menu lines like "Avocado Toast $9" or promo codes fit
+- Designs span 1:1, 4:5, 3:4, 4:3 and 9:16 formats for feed posts, stories
+  and page banners; edit the photos, words and prices, then export as PNG
 ### v1.5.0 - more GIF effects & fireworks
 
 - **Four new animated effects**: fireworks (rockets bursting into radiating
